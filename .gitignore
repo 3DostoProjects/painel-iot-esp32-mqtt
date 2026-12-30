@@ -1,0 +1,12 @@
+# dados pessoais e chaves
+.env
+config.py
+config.h
+.streamlit/secrets.toml
+*.db
+
+# arquivos gerados
+.venv/
+__pycache__/
+.vscode/
+.DS_Store
